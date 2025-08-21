@@ -1,0 +1,319 @@
+/* CSS Variables */
+:root {
+  --circle-size: clamp(1.5rem, 5vw, 3rem);
+  --spacing: clamp(0.25rem, 2vw, 0.5rem);
+}
+
+/* Calendar Styles */
+th.fc-col-header-cell {
+  border-bottom: 0;
+  font-weight: 400;
+  padding-top: 10px;
+  text-transform: uppercase;
+}
+
+.fc-daygrid-day-top {
+  justify-content: center;
+}
+
+.fc-daygrid-day-number {
+  font-weight: 600;
+}
+
+.fc-event {
+  display: flex;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.fc-event-title {
+  max-width: fit-content;
+}
+
+.app-day-cell > .fc-daygrid-day-frame {
+  min-height: unset;
+  height: 65px;
+  cursor: pointer;
+}
+
+.fc-daygrid-day-events {
+  height: 165px;
+  overflow: hidden;
+}
+
+.fc-daygrid-more-link {
+  display: flex;
+  justify-content: center;
+  float: unset !important;
+}
+
+.fc-day-today
+  > .fc-daygrid-day-frame
+  > .fc-daygrid-day-top
+  > .fc-daygrid-day-number {
+  background-color: #ffa31d;
+  border-radius: 50%;
+  padding: 5px;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.fc-daygrid-day-top {
+  margin-top: 10px;
+}
+
+.fc-scroller-liquid-absolute {
+  overflow: hidden !important;
+}
+
+.fc-day-other.fc-daygrid-day.app-day-cell {
+  background-color: #f4f4f4;
+  color: #626262;
+}
+
+.fc-daygrid-day.app-day-cell,
+.fc-day-today.fc-daygrid-day.app-day-cell {
+  background-color: #fff;
+}
+
+.fc-daygrid-day-top {
+  opacity: 1 !important;
+}
+
+.app-all-day {
+  display: none;
+}
+
+.fc-scroller {
+  overflow: hidden !important;
+}
+
+table.fc-col-header {
+  background: #fff;
+}
+
+.fc-scrollgrid-section-header {
+  background: #fff;
+}
+
+/* Honeycomb styles */
+.honeycomb-link {
+  cursor: pointer;
+}
+
+/* Date picker styles */
+.chakra-popover__popper:has(> .date-picker-gc-popover-content) {
+  z-index: 999999;
+}
+
+/* Scrollbar Styles */
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #e6e6e6;
+}
+::-webkit-scrollbar-thumb {
+  background: rgb(179 179 179 / 55%);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(150, 150, 150);
+}
+::-moz-scrollbar {
+  width: 8px;
+  height: 10px;
+}
+::-moz-scrollbar-track {
+  background: #e6e6e6;
+}
+::-moz-scrollbar-thumb {
+  background: rgb(179 179 179 / 55%);
+  border-radius: 10px;
+}
+::-moz-scrollbar-thumb:hover {
+  background: rgb(150, 150, 150);
+}
+
+/* Form Switch Styles */
+.chakra-switch__track {
+  margin: 10px !important;
+}
+
+.status-switch-inactive > .chakra-switch__track {
+  border: 1px solid #a8a8a8;
+  background: transparent;
+}
+.status-switch-inactive > .chakra-switch__track > .chakra-switch__thumb {
+  background: #a8a8a8;
+}
+
+/* Date Picker Styles */
+.chakra-dayzed-datepicker > input::placeholder {
+  color: transparent !important;
+}
+
+/* Input Styles */
+::-webkit-input-placeholder {
+  /* WebKit browsers */
+  color: transparent;
+}
+:-moz-placeholder {
+  /* Mozilla Firefox 4 to 18 */
+  color: transparent;
+}
+::-moz-placeholder {
+  /* Mozilla Firefox 19+ */
+  color: transparent;
+}
+:-ms-input-placeholder {
+  /* Internet Explorer 10+ */
+  color: transparent;
+}
+.date-picker-gc > input::placeholder {
+  color: transparent;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+textarea:-webkit-autofill:hover,
+textarea:-webkit-autofill:focus,
+select:-webkit-autofill,
+select:-webkit-autofill:hover,
+select:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0px 1000px #ffffff inset !important;
+}
+
+/* CKEditor Styles */
+.ck-editor__editable {
+  min-height: 200px !important;
+}
+
+.hide-scrollbar {
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.hover-underline {
+  &:hover {
+    text-decoration: none;
+  }
+}
+/* Stepper Route Tabs */
+.stepper-tab {
+  display: flex;
+  width: 100%;
+}
+
+.stepper-tab-item-2 {
+  display: flex;
+  align-items: center;
+}
+
+.stepper-tab-item-2:not(:last-child) {
+  flex: 1;
+}
+
+.stepper-tab-item-2:not(:last-child):after {
+  content: "";
+  position: relative;
+  z-index: 0;
+  height: 2px;
+  background-color: #000000;
+  flex: 1;
+}
+
+.stepper-tab-item-1 {
+  display: flex;
+  align-items: center;
+}
+
+.stepper-tab-item-1:not(:last-child) {
+  flex: 1;
+}
+
+.stepper-tab-item-1:not(:last-child):after {
+  content: "";
+  position: relative;
+  z-index: 0;
+  height: 2px;
+  background-color: #cfd1d6;
+  flex: 1;
+}
+.stepper-tab__title {
+  font-weight: bold;
+  font-size: clamp(1rem, 4vw, 1.25rem);
+  position: absolute;
+  margin-top: 45px;
+  max-width: 116px;
+}
+
+.full-width {
+  width: 100%;
+}
+
+/* for footer Extra clickable area removed */
+footer.css-tetfg .css-6e1k1v a.css-1xdeavr {
+  width: fit-content;
+}
+
+/* for clendar box task list */
+.fc .fc-daygrid-day-frame {
+  min-height: 100% !important;
+  position: relative;
+}
+.fc-daygrid-day-events {
+  overflow-y: auto;
+  height: calc(100% - 30%);
+  max-height: 100%;
+}
+
+/* for Rich text Error Style */
+.customStyleEditor
+  .chakra-form-control.css-1c7bo70[data-invalid]
+  .ck.ck-content.ck-editor__editable.ck-rounded-corners.ck-editor__editable_inline {
+  border-color: #e53e3e !important;
+  border-width: 2px !important;
+  border-bottom-left-radius: 8px !important;
+  border-bottom-right-radius: 8px !important;
+}
+.customStyleEditor
+  .chakra-form-control.css-1c7bo70[data-invalid]
+  .ck.ck-toolbar.ck-toolbar_grouping {
+  border-color: #e53e3e !important;
+  border-width: 2px !important;
+  border-top-left-radius: 8px !important;
+  border-top-right-radius: 8px !important;
+  border-bottom: 0;
+}
+
+section#chakra-modal-\:r39\: svg.chakra-icon.css-6ey7w3 {
+  width: 40px;
+  height: 35px;
+}
+
+.scrollY-none {
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.scrollY-none::-webkit-scrollbar {
+  display: none;
+}
+
+video {
+  object-fit: cover;
+}
+/* Feed.css */
+.scroll-container {
+  scroll-snap-type: y mandatory;
+  -webkit-overflow-scrolling: touch;
+}
